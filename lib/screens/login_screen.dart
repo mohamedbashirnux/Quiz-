@@ -181,7 +181,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         ),
                         const SizedBox(height: 8),
                         Text(
-                          "Admin Login",
+                          "Login as your type",
                           style: TextStyle(
                             fontSize: 16,
                             color: Colors.grey[600],
