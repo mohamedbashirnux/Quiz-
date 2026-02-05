@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "name": "Flutter (lib\\Teacher\\add_quiz.dart)",
+            "type": "dart",
+            "request": "launch",
+            "cwd": "quiz",
+            "program": "lib\\Teacher\\add_quiz.dart"
+        }
+    ]
+}
