@@ -1,41 +1,39 @@
-# Quiz Management System
+# Quiz Management App
 
-A Flutter mobile application for managing and conducting quizzes in educational institutions.
-
-## About
-
-This is a comprehensive quiz management system where administrators can manage the entire educational structure, teachers can create and assign quizzes, and students can take quizzes and view their results.
+A Flutter app for schools: admins manage the school, teachers create quizzes, and students take them.
 
 ## Features
 
-### Admin Features
-- Create and manage admin accounts
-- Add and manage students with username and password
-- Add and manage teachers with credentials
-- Create and manage classes
-- Add and manage subjects
-- Allocate teachers to subjects
+**Admin**
+- Dashboard
+- Manage classes, subjects, students and teachers
+- Assign teachers to subjects
 
-### Teacher Features
-- Sign in with credentials
-- Create quiz questions
-- Assign quizzes to classes
-- View student results after quiz submission
-- Monitor student performance
+**Teacher**
+- Create quizzes and add questions
+- See student results
 
-### Student Features
-- Sign in with credentials
-- View assigned quizzes
-- Take quizzes online
-- Submit quiz answers
-- View quiz history
+**Student**
+- See the quizzes for their class
+- Take quizzes and submit answers
 
 ## Tech Stack
 
-- Flutter (Mobile App)
-- MySQL (Database)
-- Web API Backend
+- Flutter (Dart)
+- PHP and MySQL API: [quiz-backend-](https://github.com/mohamedbashirnux/quiz-backend-)
 
-## Note
+## How to Run
 
-This project includes only the Flutter mobile application. The backend API and MySQL database are separate components.
+1. Set up the API and database from [quiz-backend-](https://github.com/mohamedbashirnux/quiz-backend-).
+2. Open `lib/api/api.dart` and change `baseUrl` to the address of your API:
+
+   ```dart
+   static const String baseUrl = 'http://YOUR-IP/Quiz';
+   ```
+
+3. Run the app:
+
+   ```bash
+   flutter pub get
+   flutter run
+   ```
